@@ -1,0 +1,26 @@
+name: 反馈地图或讲解错误
+description: 指出地名、地形、交通线、边界示意、文字或配音的问题。
+title: "[内容纠错] "
+body:
+  - type: markdown
+    attributes:
+      value: 地图用于教学观察。请用公共地名描述位置，不要公开家庭地址、学校、孩子照片或个人行程。
+  - type: input
+    id: place
+    attributes:
+      label: 涉及哪个地标、线路或课堂？
+      placeholder: 例如，秦岭对照中的佛坪站
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: 你看到了什么或听到了什么？建议如何修改？
+      description: 如果方便，请写上应用版本和打开这个画面的步骤。
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: 可供核对的公开资料
+      description: 可填写公开资料标题或链接。

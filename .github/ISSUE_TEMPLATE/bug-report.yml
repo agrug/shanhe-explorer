@@ -1,0 +1,35 @@
+name: 报告使用问题
+description: 安装、画面、声音、飞行或下载遇到了问题。
+title: "[使用问题] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: 这里的内容会公开显示。请家长代为提交，截图请遮挡姓名、面部、住址、学校和设备序列号。
+  - type: input
+    id: version
+    attributes:
+      label: 使用的版本
+      description: 在「山河漫游 → 关于山河漫游」查看。若无法打开，可以填写安装包名称。
+      placeholder: 例如 v1.3.1
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Mac 芯片与 macOS 版本
+      description: 只填写芯片和系统版本，无需上传「关于本机」截图。
+  - type: textarea
+    id: steps
+    attributes:
+      label: 问题发生前做了什么？
+      placeholder: 例如，选择秦岭，点「放大细看」，切换到飞行视角。
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: 你原本想看到什么？实际发生了什么？
+      description: 如有报错，请摘录相关提示，省略私人路径和个人信息。
+    validations:
+      required: true

@@ -1,0 +1,24 @@
+name: 建议新玩法
+description: 分享希望探索的地点、旅行路线、游戏或使用体验。
+title: "[建议] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: 请家长代为提交。用公开地标举例，无需提供孩子的姓名、照片、学校或住址。
+  - type: textarea
+    id: question
+    attributes:
+      label: 想和孩子一起探索什么？
+      placeholder: 例如，孩子好奇黄河为什么会拐一个大弯。
+    validations:
+      required: true
+  - type: textarea
+    id: activity
+    attributes:
+      label: 你希望怎样玩？
+      placeholder: 例如，点一滴水，沿着河道追到入海口，途中可以停下来听故事。
+  - type: textarea
+    id: experience
+    attributes:
+      label: 现在的玩法哪里还不够方便？
