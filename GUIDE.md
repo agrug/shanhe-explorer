@@ -6,7 +6,17 @@
 
 点苹果菜单 →「关于本机」，确认「芯片」一栏是 Apple 芯片。v1.3.1 适用于 Apple 芯片的 Mac，暂不支持 Intel Mac、Windows、iPhone 或 iPad。
 
-安装包准备中。发布后请从 [Releases](https://github.com/agrug/shanhe-explorer/releases) 获取安装包，按该版本的安装说明操作。安装后约占 1 GB，另需预留解压和下载地形所用的空间。
+系统要求为 macOS 13 或更高版本。安装后约占 1 GB，额外下载地形还需预留空间。
+
+1. [下载山河漫游 v1.3.1 · DMG · 784.7 MB](https://github.com/agrug/shanhe-explorer/releases/download/v1.3.1/shanhe-explorer-1.3.1-arm64.dmg)。也可在[发行说明](https://github.com/agrug/shanhe-explorer/releases/tag/v1.3.1)的 **Assets** 中选择 `shanhe-explorer-1.3.1-arm64.dmg`。
+2. 打开「终端」，输入 `shasum -a 256` 和一个空格，将 DMG 文件拖入终端后按回车。核对输出是否与下方的 SHA-256 一致。
+3. 校验通过后打开 DMG，将「山河漫游」拖入「应用程序」，再从「应用程序」中打开。
+
+```text
+aa87aef41f2428a070d1b8430da5cccecb9b0d8df8a62c838a09c9ff02de6eb1
+```
+
+此版本使用本地临时签名，未经 Apple 公证，首次打开可能被 macOS 拦截。请先核实来源和校验值，参阅 [Apple 安全说明](https://support.apple.com/zh-cn/102445)。如提示应用已损坏或会损坏电脑，请停止安装。
 
 ## 和孩子一起上第一堂课
 

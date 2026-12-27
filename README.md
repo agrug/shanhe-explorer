@@ -15,11 +15,13 @@
 
 ## 下载与安装
 
-**v1.3.1 · Mac 安装包准备中**　适用于 Apple 芯片的 Mac，安装后约占 1 GB。无需注册，首次打开即可离线探索。
+**[下载山河漫游 v1.3.1 · DMG · 784.7 MB](https://github.com/agrug/shanhe-explorer/releases/download/v1.3.1/shanhe-explorer-1.3.1-arm64.dmg)**
 
-[前往 GitHub Releases](https://github.com/agrug/shanhe-explorer/releases) · [查看使用指南](GUIDE.md) · [试听秦岭讲解](https://shanhe.gruglara.love/assets/qinling.mp3)
+适用于搭载 Apple 芯片且运行 macOS 13 或更高版本的 Mac，安装后约占 1 GB。无需注册，首次打开即可离线探索。
 
-安装包发布后，请在对应版本的 **Assets** 里选择 Mac 安装包。GitHub 自动生成的 **Source code** 压缩包只包含本页的介绍和图片，无法安装应用。
+[发行说明](https://github.com/agrug/shanhe-explorer/releases/tag/v1.3.1) · [SHA-256 校验文件](https://github.com/agrug/shanhe-explorer/releases/download/v1.3.1/SHA256SUMS.txt) · [查看使用指南](GUIDE.md) · [试听秦岭讲解](https://shanhe.gruglara.love/assets/qinling.mp3)
+
+此版本使用本地临时签名，未经 Apple 公证，首次打开可能被 macOS 拦截。请按[使用指南](GUIDE.md)核对文件并安装。
 
 ## 第一次打开，先去哪里？
 
