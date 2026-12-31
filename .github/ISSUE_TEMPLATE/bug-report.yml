@@ -17,8 +17,8 @@ body:
   - type: input
     id: device
     attributes:
-      label: Mac 芯片与 macOS 版本
-      description: 只填写芯片和系统版本，无需上传「关于本机」截图。
+      label: 处理器与系统版本
+      description: 例如 Intel x64 和 Windows 11，或 Apple M2 和 macOS 14。无需上传设备信息截图。
   - type: textarea
     id: steps
     attributes:

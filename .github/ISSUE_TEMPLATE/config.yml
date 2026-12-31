@@ -5,4 +5,4 @@ contact_links:
     about: 查看设备要求、键盘操作、秦岭对照和离线地图使用方法。
   - name: 版本发布与下载
     url: https://github.com/agrug/shanhe-explorer/releases
-    about: 已开放下载的 Mac 安装包将列在这里。
+    about: 下载 Windows x64 和 Mac 版安装包，查看校验文件。

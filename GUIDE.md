@@ -2,9 +2,29 @@
 
 [返回产品主页](README.md) · [观看实机演示](https://shanhe.gruglara.love/assets/demo.mp4)
 
-## 准备一台 Mac
+## 在 Windows 上安装
 
-点苹果菜单 →「关于本机」，确认「芯片」一栏是 Apple 芯片。v1.3.1 适用于 Apple 芯片的 Mac，暂不支持 Intel Mac、Windows、iPhone 或 iPad。
+1. 在「设置 → 系统 → 关于」中查看系统类型。确认电脑运行 64 位 Windows，使用 Intel 或 AMD 的 x64 处理器。不支持 32 位 Windows。
+2. [下载山河漫游 v1.3.1 · EXE · 820.2 MB](https://github.com/agrug/shanhe-explorer/releases/download/v1.3.1/shanhe-explorer-1.3.1-win-x64-setup.exe)。在下载文件夹打开 PowerShell，运行下方命令，核对输出的 Hash 和[校验文件](https://github.com/agrug/shanhe-explorer/releases/download/v1.3.1/shanhe-explorer-1.3.1-win-x64-SHA256SUMS.txt)。字母大小写不影响结果。
+3. Windows 安装包未签名，系统可能提示发布者未知。请确认下载来源和校验值，若有疑问请停止安装。核对通过后双击 EXE，按提示安装，从桌面或开始菜单打开「山河漫游」。
+
+```powershell
+Get-FileHash -Algorithm SHA256 .\shanhe-explorer-1.3.1-win-x64-setup.exe
+```
+
+**EXE 的 SHA-256**
+
+```text
+732cbca3b94b61d23b3a288416d58b7a06594eee1b1771cc880bd12e232763c0
+```
+
+按 Alt 可显示菜单。升级前请退出应用。可通过「设置 → 应用」卸载，已下载的地形会保留。
+
+Windows 版已在 Windows 11 ARM 虚拟机中通过 x64 仿真测试，尚未在 Intel 或 AMD 实机上验证显卡表现。
+
+## 在 Mac 上安装
+
+点苹果菜单 →「关于本机」，确认「芯片」一栏是 Apple 芯片。v1.3.1 适用于 Apple 芯片的 Mac，暂不支持 Intel Mac、iPhone 或 iPad。
 
 系统要求为 macOS 13 或更高版本。安装后约占 1 GB，额外下载地形还需预留空间。
 

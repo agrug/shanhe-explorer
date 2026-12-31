@@ -15,13 +15,14 @@
 
 ## 下载与安装
 
-**[下载山河漫游 v1.3.1 · DMG · 784.7 MB](https://github.com/agrug/shanhe-explorer/releases/download/v1.3.1/shanhe-explorer-1.3.1-arm64.dmg)**
+| 电脑 | v1.3.1 安装包 | 校验文件 |
+| --- | --- | --- |
+| Windows x64（Intel / AMD） | [下载 EXE · 820.2 MB](https://github.com/agrug/shanhe-explorer/releases/download/v1.3.1/shanhe-explorer-1.3.1-win-x64-setup.exe) | [SHA-256](https://github.com/agrug/shanhe-explorer/releases/download/v1.3.1/shanhe-explorer-1.3.1-win-x64-SHA256SUMS.txt) |
+| Mac（Apple 芯片，macOS 13 及以上） | [下载 DMG · 784.7 MB](https://github.com/agrug/shanhe-explorer/releases/download/v1.3.1/shanhe-explorer-1.3.1-arm64.dmg) | [SHA-256](https://github.com/agrug/shanhe-explorer/releases/download/v1.3.1/SHA256SUMS.txt) |
 
-适用于搭载 Apple 芯片且运行 macOS 13 或更高版本的 Mac，安装后约占 1 GB。无需注册，首次打开即可离线探索。
+Windows 安装包未签名，可能提示发布者未知。Mac 版未经 Apple 公证，首次打开可能被系统拦截。请先按[使用指南](GUIDE.md)核对文件并安装。无需注册，第一次打开即可离线探索。
 
-[发行说明](https://github.com/agrug/shanhe-explorer/releases/tag/v1.3.1) · [SHA-256 校验文件](https://github.com/agrug/shanhe-explorer/releases/download/v1.3.1/SHA256SUMS.txt) · [查看使用指南](GUIDE.md) · [试听秦岭讲解](https://shanhe.gruglara.love/assets/qinling.mp3)
-
-此版本使用本地临时签名，未经 Apple 公证，首次打开可能被 macOS 拦截。请按[使用指南](GUIDE.md)核对文件并安装。
+[发行说明](https://github.com/agrug/shanhe-explorer/releases/tag/v1.3.1) · [查看使用指南](GUIDE.md) · [试听秦岭讲解](https://shanhe.gruglara.love/assets/qinling.mp3)
 
 ## 第一次打开，先去哪里？
 
