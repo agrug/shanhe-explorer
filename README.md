@@ -1,8 +1,8 @@
-[![山河漫游 · Shanhe Explorer｜和孩子一起，看见中国。](assets/banner.jpg)](https://shanhe.gruglara.love/)
+[![山河漫游 · Shanhe Explorer｜和孩子一起，看见中国。](assets/banner.jpg)](https://shanhe.school/)
 
 <p align="center">
-  <a href="https://shanhe.gruglara.love/"><strong>产品官网</strong></a>　·　
-  <a href="https://shanhe.gruglara.love/assets/demo.mp4"><strong>观看 24 秒演示</strong></a>　·　
+  <a href="https://shanhe.school/"><strong>产品官网</strong></a>　·　
+  <a href="https://shanhe.school/assets/demo.mp4"><strong>观看 24 秒演示</strong></a>　·　
   <a href="#下载与安装"><strong>下载与安装</strong></a>　·　
   <a href="CHANGELOG.md">版本记录</a>　·　
   <a href="https://github.com/agrug/shanhe-explorer/issues/new/choose">反馈与建议</a>　·　
@@ -22,7 +22,7 @@
 
 Windows 安装包未签名，可能提示发布者未知。Mac 版未经 Apple 公证，首次打开可能被系统拦截。请先按[使用指南](GUIDE.md)核对文件并安装。无需注册，第一次打开即可离线探索。
 
-[发行说明](https://github.com/agrug/shanhe-explorer/releases/tag/v1.3.1) · [查看使用指南](GUIDE.md) · [试听秦岭讲解](https://shanhe.gruglara.love/assets/qinling.mp3)
+[发行说明](https://github.com/agrug/shanhe-explorer/releases/tag/v1.3.1) · [查看使用指南](GUIDE.md) · [试听秦岭讲解](https://shanhe.school/assets/qinling.mp3)
 
 ## 第一次打开，先去哪里？
 
@@ -56,7 +56,7 @@ Windows 安装包未签名，可能提示发布者未知。Mac 版未经 Apple �
 | **v1.4 · 跟着车去旅行** | **v1.5 · 山有多高** | **v1.6 · 小水滴和地图游戏** |
 | 坐火车去成都，换汽车过秦岭，沿途停下来听讲解。 | 自己选两点，从侧面观察山峰、河谷和平原。 | 跟着小水滴沿长江去大海，玩路线排序和地形配对。 |
 
-以上内容仍在规划中，可能根据亲子体验反馈调整。[查看开发计划](https://shanhe.gruglara.love/#roadmap)
+以上内容仍在规划中，可能根据亲子体验反馈调整。[查看开发计划](https://shanhe.school/#roadmap)
 
 ## 反馈与说明
 
@@ -64,6 +64,6 @@ Windows 安装包未签名，可能提示发布者未知。Mac 版未经 Apple �
 - [到交流区分享玩法](https://github.com/agrug/shanhe-explorer/discussions) · 想知道其他家庭从哪一站开始探索？欢迎分享你们遇到的地理问题。
 - 反馈会公开显示。请家长代为提交，隐去姓名、学校、家庭住址、面部照片等个人信息。
 - 地形、边界和交通示意仅用于教学观察。交通数据 © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright)。
-- [隐私说明](PRIVACY.md) · [数据来源与第三方署名](NOTICES.txt) · [常见问题](https://shanhe.gruglara.love/#faq)
+- [隐私说明](PRIVACY.md) · [数据来源与第三方署名](NOTICES.txt) · [常见问题](https://shanhe.school/#faq)
 
 本仓库用于产品介绍、版本发布和用户反馈。山河漫游应用源码未公开。

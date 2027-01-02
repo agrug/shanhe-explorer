@@ -1,6 +1,6 @@
 # <img src="assets/logo.webp" width="44" alt=""> 山河漫游使用指南
 
-[返回产品主页](README.md) · [观看实机演示](https://shanhe.gruglara.love/assets/demo.mp4)
+[返回产品主页](README.md) · [观看实机演示](https://shanhe.school/assets/demo.mp4)
 
 ## 在 Windows 上安装
 
@@ -66,4 +66,4 @@ aa87aef41f2428a070d1b8430da5cccecb9b0d8df8a62c838a09c9ff02de6eb1
 
 「已下载」中可以清理额外地块或调整空间上限。默认上限为 5 GB，调低上限不会自动删除已有地块。地形精度提高后，河流和边界线的精度保持不变。
 
-[更多常见问题](https://shanhe.gruglara.love/#faq) · [反馈问题](https://github.com/agrug/shanhe-explorer/issues/new/choose)
+[更多常见问题](https://shanhe.school/#faq) · [反馈问题](https://github.com/agrug/shanhe-explorer/issues/new/choose)
